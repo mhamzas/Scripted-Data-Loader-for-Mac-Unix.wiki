@@ -1,1 +1,1 @@
-Welcome to the Scripted-Data-Loader-for-Mac-Unix wiki!
+Go to instructions page from the right menu.
