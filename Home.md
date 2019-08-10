@@ -1,1 +1,0 @@
-Go to instructions page from the right menu.
