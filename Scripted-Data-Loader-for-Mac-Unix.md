@@ -27,5 +27,5 @@ DataLoader JAR file from Windows or built from the open source project [If chang
 This should produce the output file in the data/ directory and if the debug log was enabled, the trace file in the status/ directory.
 
 9. Edit the scheduler file and add this file in crontab (for cronjob)
-$ echo "* * * * * /path/to/sdl_scheduler.sh" >> crontab -e
+> $ echo "* * * * * /path/to/sdl_scheduler.sh" >> crontab -e
 Enjoy!
